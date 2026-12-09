@@ -1,4 +1,4 @@
-# 研究室向け HTCondor 構築・利用ガイド
+# HTCondor 構築・利用ガイド
 
 研究室の PC で計算資源を共有し、別の PC で解析ジョブを実行するための日本語マニュアルです。Ubuntu 22.04・24.04 LTS（amd64）と HTCondor 25.0 系を対象としています。
 
@@ -21,3 +21,9 @@ npm run preview
 ```
 
 原稿は `guide/` 内で編集します。更新時は `package.json` が ZIP の直下にある構成を維持してください。main ブランチの更新時に GitHub Actions がサイトをビルドし、GitHub Pages に公開します。
+
+## ライセンス
+
+© 2026 [Haruki Niwa](https://nha6ki.github.io/)
+
+本ガイドの本文・図表、サンプルコード、HTCondor Pool Status、Web サイトのコードには [MIT License](LICENSE) を適用します。第三者の著作物には各提供元のライセンスが適用されます。
