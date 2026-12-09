@@ -1,13 +1,13 @@
 # HTCondor 構築・利用ガイド
 
-研究室の PC で計算資源を共有し、別の PC で解析ジョブを実行するための日本語マニュアルです。Ubuntu 22.04・24.04 LTS（amd64）と HTCondor 25.0 系を対象としています。
+研究室の PC で計算資源を共有し、別の PC で解析ジョブを実行するための日本語ガイドです。Ubuntu 22.04・24.04 LTS（amd64）と HTCondor 25.0 系を対象としています。
 
-**[Web 版を読む](https://nha6ki.github.io/htcondor-lab-guide/)** ・ [全10編・付録6件と実行例をダウンロード（ZIP）](https://nha6ki.github.io/htcondor-lab-guide/manual.zip)
+**[Web 版を読む](https://nha6ki.github.io/htcondor-lab-guide/)** ・ [分冊版と実行例をダウンロード（ZIP）](https://nha6ki.github.io/htcondor-lab-guide/manual.zip)
 
 ## 内容
 
 - **導入編（第1〜4編）**　プール管理用PCの設定、参加PCの追加、管理者による受け入れ
-- **実践編（第5〜10編）**　ジョブの投入、共有ストレージと Python 環境の構築、PyTorch、MATLAB、DAGMan
+- **実践編（第5〜10編）**　ジョブの投入、共有 Python 環境の構築、PyTorch、MATLAB、DAGMan
 - **付録**　コマンド、設定、トラブルシューティング、ネットワーク
 
 ## 原稿とサイトの更新
